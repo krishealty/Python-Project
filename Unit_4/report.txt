@@ -1,0 +1,12 @@
+Lines: 24
+Words: 144
+Characters: 1208
+INFO: 8
+WARNING: 8
+ERROR: 8
+Top five words:
+request: 24
+server: 16
+info: 8
+completed: 8
+warning: 8

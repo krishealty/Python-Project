@@ -1,0 +1,73 @@
+{
+    "summary": {
+        "CSE": {
+            "mean": 57.5,
+            "min": 35.0,
+            "max": 80.0,
+            "count": 4
+        },
+        "ECE": {
+            "mean": 67.5,
+            "min": 45.0,
+            "max": 90.0,
+            "count": 4
+        },
+        "IT": {
+            "mean": 62.5,
+            "min": 40.0,
+            "max": 85.0,
+            "count": 4
+        }
+    },
+    "records": [
+        {
+            "ID": "6",
+            "Name": "Kiran",
+            "Branch": "ECE",
+            "Score": 60.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "7",
+            "Name": "Meera",
+            "Branch": "CSE",
+            "Score": 65.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "8",
+            "Name": "Raj",
+            "Branch": "IT",
+            "Score": 70.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "9",
+            "Name": "Isha",
+            "Branch": "ECE",
+            "Score": 75.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "10",
+            "Name": "Dev",
+            "Branch": "CSE",
+            "Score": 80.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "11",
+            "Name": "Tara",
+            "Branch": "IT",
+            "Score": 85.0,
+            "Status": "Pass"
+        },
+        {
+            "ID": "12",
+            "Name": "Om",
+            "Branch": "ECE",
+            "Score": 90.0,
+            "Status": "Pass"
+        }
+    ]
+}
